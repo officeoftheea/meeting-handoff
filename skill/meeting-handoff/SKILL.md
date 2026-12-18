@@ -96,7 +96,11 @@ Use the exact layout in [references/handoff-format.md](references/handoff-format
 6. **Not flagged, and why.**
 7. **Ledger.**
 
-Every flag in sections 1 and 3 gets: what's wrong (names and dates), what it affects, Promised by / Decided by / Owns next step, sources with dates, a suggested next move, and a short draft. When the fix depends on someone else, write a backup draft for the case where they can't do it (for example: ask the approver to move up the review; if they can't, ask the person who promised to reset the expectation).
+Every flag in sections 1 and 3 gets: what's wrong (names and dates), what it affects, Promised by / Decided by / Owns next step, sources with dates, and a suggested next move.
+
+Write a short draft when the sources identify who should receive it or the EA confirms the recipient. If the sources say who owes the deliverable but leave it unclear who should follow up, show the two roles separately. Mark the follow-up owner as **UNKNOWN**, ask the EA who should take it, and wait for confirmation before drafting that follow-up.
+
+When the fix depends on someone else and the sources identify the appropriate recipients, write a backup draft. For example, ask the approver to move up the review. If they can't, ask the person who made the promise to reset the expectation.
 
 ### Step 4: Ledger and follow-ups
 
